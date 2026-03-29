@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Hare Krishna Community</string>
+
+  <!-- Firebase Configuration -->
+  <string name="firebase_database_url">https://hkm-community-app.firebaseio.com</string>
+  <string name="gcm_defaultSenderId">917096778976</string>
+  <string name="google_storage_bucket">hkm-community-app.firebasestorage.app</string>
+  <string name="google_app_id">1:917096778976:android:1abc33d5d30cc4ad6f9485</string>
+  <string name="google_api_key">AIzaSyAI-1cImkJ4-6o-RH3PZUT6fGLDuSYjfKA</string>
+  <string name="google_crash_reporting_api_key">AIzaSyAI-1cImkJ4-6o-RH3PZUT6fGLDuSYjfKA</string>
+  <string name="project_id">hkm-community-app</string>
+</resources>
